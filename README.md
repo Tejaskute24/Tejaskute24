@@ -86,13 +86,11 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 
 ---
 
-### 4. **FlowState — Developer Cognitive Workflow &amp; Task Orchestrator**
-* **Problem Solved**: Enhances developer deep-work efficiency by reducing context switching and intelligently structuring execution pipelines.
-* **Technical Description**: A focused productivity and development orchestrator that tracks cognitive sessions, automates milestone delivery, and manages context-aware developer priorities.
-* **Key Contributors**: **Tejas Kute** &bull; **Shreya Desai** &bull; **Aaryan Raorane**
-* **Contribution**: Designed the state synchronization engine, modular task decomposition system, and minimal distraction-free developer interface.
-* **Tech Stack**: TypeScript, React / Next.js, Node.js, Tailwind CSS, Local Persistence.
-* **Repository**: [FlowState Project Repository](https://github.com/Tejaskute24/flowstate)
+### 4. **CivicFix — Urban Civic Issue Reporting &amp; AI Triage Platform**
+* **Problem Solved**: Eliminates fragmented civic reporting, duplicate municipal complaints, lack of intelligent prioritization, and unverified "fixed" claims through an end-to-end urban intelligence platform.
+* **Technical Description**: A full-stack civic issue platform featuring 60-second GPS-tagged photo reporting, PostGIS geospatial deduplication (within 500m), multimodal AI visual similarity and before/after repair verification (Gemini 2.0 Flash), a 4-factor Priority Scoring model (1–100), an anti-spam &amp; fraud engine, and clustered GeoJSON maps.
+* **Tech Stack**: PostGIS, Gemini 2.0 Flash (Vision), GeoJSON, Full-Stack Web Architecture.
+* **Repository**: [CivicFix Project Repository](https://github.com/WisdomKingAR/CivicFix)
 
 ---
 
