@@ -140,6 +140,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 * **2&times; Hackathon Finalist**
   * **Atharva University Mumbai 24 Hours Hackathon &mdash; Finalist**: Engineered high-impact, time-critical software solutions under intensive 24-hour hackathon constraints.
   * **Cyber Cypher 5.0 Hackathon &mdash; Finalist**: Qualified into grand finals solving cybersecurity, algorithmic problem-solving, and system resilience challenges.
+* **IIT Bombay Zero Code Contest &mdash; Finalist** &mdash; Selected as a finalist in Techfest's ZeroCode challenge, a national AI-assisted web development competition hosted by IIT Bombay.
 * **Smart India Hackathon (SIH) Participant / Ideator** &mdash; Team contributor on automated civic analytics and intelligent problem management platforms with collaborators.
 * **Open Source Contributor &amp; Technical Builder** &mdash; Active participant in technical symposiums, hackathons, and student engineering development initiatives.
 
